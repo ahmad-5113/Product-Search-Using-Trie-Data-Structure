@@ -1,0 +1,203 @@
+Name,Product SKU,Description,Company,Price,Category,Tags,Stock Status,Rating
+ASUS ROG Strix RTX 4080,MC-GPU-4080-001,High-performance gaming graphics card with 16GB GDDR6X memory,ASUS,1199.99,Graphics Cards,"gaming,RTX,4K,ray tracing",In Stock,4.8
+Intel Core i9-13900K,MC-CPU-I9-001,24-core desktop processor with 5.8GHz max boost clock,Intel,589.99,Processors,"gaming,workstation,overclocking,LGA1700",In Stock,4.7
+Samsung 980 PRO 2TB,MC-SSD-SAM-001,PCIe 4.0 NVMe SSD with 7000MB/s read speeds,Samsung,199.99,Storage,"NVMe,PCIe 4.0,gaming,fast boot",In Stock,4.9
+Corsair Vengeance RGB Pro 32GB,MC-RAM-COR-001,DDR4-3200 RGB memory kit with dynamic lighting,Corsair,149.99,Memory,"RGB,DDR4,gaming,overclocking",In Stock,4.6
+MSI MAG B650 Tomahawk,MC-MB-MSI-001,ATX motherboard with PCIe 5.0 and DDR5 support,MSI,199.99,Motherboards,"AMD,DDR5,PCIe 5.0,gaming",In Stock,4.5
+EVGA SuperNOVA 850W,MC-PSU-EVG-001,80+ Gold modular power supply with 10-year warranty,EVGA,129.99,Power Supplies,"modular,80+ Gold,reliable,quiet",In Stock,4.7
+Noctua NH-D15,MC-COOL-NOC-001,Dual tower CPU cooler with premium fans,Noctua,99.99,Cooling,"air cooling,quiet,premium,LGA1700",In Stock,4.9
+Fractal Design Define 7,MC-CASE-FRA-001,Mid-tower case with sound dampening and cable management,Fractal Design,169.99,Cases,"mid-tower,quiet,cable management,tempered glass",In Stock,4.6
+LG 27GP850-B,MC-MON-LG-001,27-inch 1440p 165Hz IPS gaming monitor,LG,299.99,Monitors,"1440p,165Hz,IPS,G-Sync compatible",In Stock,4.7
+Logitech G Pro X Superlight,MC-MOUSE-LOG-001,Ultra-lightweight wireless gaming mouse,Logitech,149.99,Peripherals,"wireless,lightweight,gaming,esports",In Stock,4.8
+Corsair K95 RGB Platinum,MC-KB-COR-001,Mechanical gaming keyboard with Cherry MX switches,Corsair,199.99,Peripherals,"mechanical,RGB,Cherry MX,macro keys",In Stock,4.5
+SteelSeries Arctis 7P,MC-AUDIO-STE-001,Wireless gaming headset with 24-hour battery,SteelSeries,149.99,Audio,"wireless,gaming,surround sound,comfortable",In Stock,4.6
+AMD Ryzen 9 7950X,MC-CPU-AMD-001,16-core processor with 5.7GHz boost clock,AMD,699.99,Processors,"workstation,gaming,AM5,DDR5",In Stock,4.8
+NVIDIA GeForce RTX 4090,MC-GPU-NV-001,Flagship graphics card with 24GB GDDR6X,NVIDIA,1599.99,Graphics Cards,"4K,8K,ray tracing,content creation",In Stock,4.9
+Western Digital Black SN850X 1TB,MC-SSD-WD-001,High-performance gaming SSD with heatsink,Western Digital,129.99,Storage,"gaming,PCIe 4.0,heatsink,fast",In Stock,4.7
+G.Skill Trident Z5 RGB 64GB,MC-RAM-GSK-001,DDR5-5600 memory kit with RGB lighting,G.Skill,399.99,Memory,"DDR5,RGB,high speed,workstation",In Stock,4.6
+ASUS ROG Crosshair X670E Hero,MC-MB-ASUS-001,Premium ATX motherboard with WiFi 6E,ASUS,699.99,Motherboards,"premium,WiFi 6E,AM5,overclocking",In Stock,4.8
+Seasonic Focus GX-1000,MC-PSU-SEA-001,1000W 80+ Gold modular PSU,Seasonic,179.99,Power Supplies,"1000W,80+ Gold,modular,reliable",In Stock,4.7
+Arctic Liquid Freezer II 280,MC-COOL-ARC-001,280mm AIO liquid cooler with dual fans,Arctic,99.99,Cooling,"AIO,liquid cooling,280mm,quiet",In Stock,4.6
+Lian Li PC-O11 Dynamic,MC-CASE-LIA-001,Mid-tower case with dual chamber design,Lian Li,149.99,Cases,"dual chamber,tempered glass,airflow,modern",In Stock,4.8
+Dell S2721DGF,MC-MON-DELL-001,27-inch 1440p 165Hz gaming monitor,Dell,329.99,Monitors,"1440p,165Hz,fast response,adjustable",In Stock,4.5
+Razer DeathAdder V3,MC-MOUSE-RAZ-001,Ergonomic gaming mouse with Focus Pro sensor,Razer,99.99,Peripherals,"ergonomic,gaming,high DPI,wired",In Stock,4.7
+HyperX Alloy FPS Pro,MC-KB-HYP-001,Tenkeyless mechanical keyboard,HyperX,79.99,Peripherals,"tenkeyless,mechanical,compact,gaming",In Stock,4.4
+Audio-Technica ATH-M50x,MC-AUDIO-AT-001,Professional studio monitor headphones,Audio-Technica,149.99,Audio,"studio,professional,wired,accurate",In Stock,4.8
+Intel Core i5-13600K,MC-CPU-I5-001,14-core processor with 5.1GHz boost,Intel,319.99,Processors,"gaming,mainstream,LGA1700,efficient",In Stock,4.6
+MSI GeForce RTX 4070,MC-GPU-MSI-001,Mid-range gaming graphics card,MSI,599.99,Graphics Cards,"1440p gaming,ray tracing,DLSS 3,efficient",In Stock,4.7
+Crucial MX4 1TB,MC-SSD-CRU-001,SATA SSD with 3D NAND technology,Crucial,79.99,Storage,"SATA,reliable,budget,upgrade",In Stock,4.5
+Corsair Dominator Platinum RGB 32GB,MC-RAM-COR-002,Premium DDR4 memory with RGB,Corsair,249.99,Memory,"premium,DDR4,RGB,overclocking",In Stock,4.7
+Gigabyte B550 AORUS Elite,MC-MB-GIG-001,ATX motherboard with PCIe 4.0,Gigabyte,139.99,Motherboards,"B550,PCIe 4.0,RGB,value",In Stock,4.4
+Cooler Master MWE Gold 750W,MC-PSU-CM-001,750W 80+ Gold power supply,Cooler Master,99.99,Power Supplies,"750W,80+ Gold,reliable,value",In Stock,4.5
+be quiet! Dark Rock Pro 4,MC-COOL-BQ-001,Dual tower air cooler with silent operation,be quiet!,89.99,Cooling,"air cooling,silent,premium,black",In Stock,4.8
+NZXT H510,MC-CASE-NZXT-001,Compact mid-tower case with cable management,NZXT,79.99,Cases,"compact,cable management,clean,modern",In Stock,4.3
+ASUS TUF Gaming VG27AQ,MC-MON-ASUS-002,27-inch 1440p 165Hz IPS monitor,ASUS,299.99,Monitors,"1440p,IPS,165Hz,HDR",In Stock,4.6
+Logitech G502 HERO,MC-MOUSE-LOG-002,Gaming mouse with 11 programmable buttons,Logitech,79.99,Peripherals,"gaming,programmable,wired,precise",In Stock,4.7
+Keychron K2,MC-KB-KEY-001,Wireless mechanical keyboard with hot-swap,Keychron,99.99,Peripherals,"wireless,mechanical,hot-swap,compact",In Stock,4.5
+Beyerdynamic DT 770 Pro,MC-AUDIO-BEY-001,Professional closed-back headphones,Beyerdynamic,179.99,Audio,"professional,closed-back,studio,comfortable",In Stock,4.8
+AMD Ryzen 7 7700X,MC-CPU-AMD-002,8-core processor with 5.4GHz boost,AMD,399.99,Processors,"gaming,AM5,efficient,mainstream",In Stock,4.7
+Gigabyte RTX 4060 Ti,MC-GPU-GIG-001,Mid-range graphics card with 16GB VRAM,Gigabyte,499.99,Graphics Cards,"1440p,ray tracing,DLSS 3,value",In Stock,4.6
+Kingston NV2 500GB,MC-SSD-KIN-001,Budget NVMe SSD for everyday use,Kingston,39.99,Storage,"budget,NVMe,basic,upgrade",In Stock,4.3
+Team T-Force Delta RGB 16GB,MC-RAM-TEAM-001,DDR4 memory with RGB lighting,Team Group,69.99,Memory,"DDR4,RGB,budget,gaming",In Stock,4.4
+ASRock B450M Pro4,MC-MB-ASR-001,Micro-ATX motherboard for AMD,ASRock,69.99,Motherboards,"micro-ATX,B450,budget,compact",In Stock,4.2
+EVGA BR 600W,MC-PSU-EVG-002,600W 80+ Bronze power supply,EVGA,59.99,Power Supplies,"600W,80+ Bronze,budget,basic",In Stock,4.1
+Cooler Master Hyper 212,MC-COOL-CM-001,Tower air cooler for mainstream CPUs,Cooler Master,34.99,Cooling,"air cooling,budget,reliable,popular",In Stock,4.4
+Thermaltake Versa H18,MC-CASE-TT-001,Micro-ATX case with side window,Thermaltake,49.99,Cases,"micro-ATX,budget,compact,window",In Stock,4.0
+AOC 24G2,MC-MON-AOC-001,24-inch 1080p 144Hz gaming monitor,AOC,149.99,Monitors,"1080p,144Hz,budget,gaming",In Stock,4.3
+Redragon M652,MC-MOUSE-RED-001,Budget gaming mouse with RGB,Redragon,29.99,Peripherals,"budget,gaming,RGB,wired",In Stock,4.1
+Redragon K552,MC-KB-RED-001,Mechanical gaming keyboard with blue switches,Redragon,39.99,Peripherals,"mechanical,budget,gaming,compact",In Stock,4.2
+Samson SR850,MC-AUDIO-SAM-001,Semi-open studio headphones,Samson,39.99,Audio,"semi-open,studio,budget,comfortable",In Stock,4.3
+Intel Core i3-12100F,MC-CPU-I3-001,4-core processor without integrated graphics,Intel,109.99,Processors,"budget,gaming,LGA1700,efficient",In Stock,4.5
+MSI GeForce GTX 1660 Super,MC-GPU-MSI-002,Budget gaming graphics card,MSI,229.99,Graphics Cards,"1080p gaming,budget,reliable,efficient",In Stock,4.4
+Seagate Barracuda 2TB,MC-HDD-SEA-001,2TB 7200RPM hard drive,Seagate,54.99,Storage,"HDD,storage,budget,reliable",In Stock,4.3
+Corsair Vengeance LPX 16GB,MC-RAM-COR-003,Low-profile DDR4 memory,Corsair,59.99,Memory,"DDR4,low-profile,reliable,mainstream",In Stock,4.5
+MSI A320M-A Pro,MC-MB-MSI-002,Micro-ATX motherboard for budget builds,MSI,54.99,Motherboards,"micro-ATX,A320,budget,basic",In Stock,4.0
+Thermaltake Smart 500W,MC-PSU-TT-001,500W 80+ power supply,Thermaltake,44.99,Power Supplies,"500W,80+,budget,basic",In Stock,3.9
+AMD Wraith Stealth,MC-COOL-AMD-001,Stock cooler for AMD processors,AMD,19.99,Cooling,"stock cooler,budget,basic,included",In Stock,4.0
+Rosewill FBM-X1,MC-CASE-ROSE-001,Micro-ATX budget case,Rosewill,34.99,Cases,"micro-ATX,budget,basic,compact",In Stock,3.8
+Sceptre E248W,MC-MON-SCEP-001,24-inch 1080p monitor,Sceptre,89.99,Monitors,"1080p,budget,basic,office",In Stock,4.0
+AmazonBasics 3-Button Mouse,MC-MOUSE-AMZ-001,Basic optical mouse,AmazonBasics,12.99,Peripherals,"basic,optical,budget,office",In Stock,3.7
+AmazonBasics Keyboard,MC-KB-AMZ-001,Wired membrane keyboard,AmazonBasics,19.99,Peripherals,"membrane,budget,basic,office",In Stock,3.6
+Panasonic RP-HT161,MC-AUDIO-PAN-001,Budget over-ear headphones,Panasonic,19.99,Audio,"budget,over-ear,basic,comfortable",In Stock,3.8
+AMD Ryzen 5 5600X,MC-CPU-AMD-003,6-core processor with 4.6GHz boost,AMD,199.99,Processors,"gaming,AM4,efficient,popular",In Stock,4.7
+ASUS TUF Gaming RTX 3060,MC-GPU-ASUS-001,Mid-range graphics card for 1080p gaming,ASUS,329.99,Graphics Cards,"1080p,ray tracing,DLSS,reliable",In Stock,4.5
+Samsung 970 EVO Plus 500GB,MC-SSD-SAM-002,NVMe SSD with V-NAND technology,Samsung,69.99,Storage,"NVMe,reliable,fast,mainstream",In Stock,4.6
+G.Skill Ripjaws V 32GB,MC-RAM-GSK-002,DDR4-3200 memory kit,G.Skill,119.99,Memory,"DDR4,reliable,overclocking,value",In Stock,4.5
+ASUS Prime B450M-A,MC-MB-ASUS-003,Micro-ATX motherboard with USB 3.1,ASUS,79.99,Motherboards,"micro-ATX,B450,reliable,features",In Stock,4.3
+Corsair CV650,MC-PSU-COR-001,650W 80+ Bronze power supply,Corsair,69.99,Power Supplies,"650W,80+ Bronze,reliable,mainstream",In Stock,4.4
+Cooler Master MasterLiquid ML240L,MC-COOL-CM-002,240mm AIO liquid cooler,Cooler Master,79.99,Cooling,"AIO,240mm,RGB,value",In Stock,4.3
+Cooler Master MasterBox Q300L,MC-CASE-CM-001,Mini-ITX case with flexible I/O panel,Cooler Master,39.99,Cases,"mini-ITX,compact,flexible,budget",In Stock,4.2
+LG 24MK430H-B,MC-MON-LG-002,24-inch 1080p IPS monitor,LG,99.99,Monitors,"1080p,IPS,budget,office",In Stock,4.4
+Logitech B100,MC-MOUSE-LOG-003,Basic optical mouse for office use,Logitech,15.99,Peripherals,"basic,optical,office,reliable",In Stock,4.0
+Logitech K120,MC-KB-LOG-001,Wired membrane keyboard,Logitech,24.99,Peripherals,"membrane,wired,office,reliable",In Stock,4.1
+Sony MDR-ZX110,MC-AUDIO-SONY-001,On-ear headphones with 30mm drivers,Sony,24.99,Audio,"on-ear,budget,portable,basic",In Stock,4.0
+Intel Core i7-12700K,MC-CPU-I7-001,12-core processor with 5.0GHz boost,Intel,409.99,Processors,"gaming,workstation,LGA1700,hybrid",In Stock,4.6
+EVGA GeForce RTX 3070,MC-GPU-EVG-001,High-performance graphics card,EVGA,499.99,Graphics Cards,"1440p,ray tracing,DLSS,gaming",In Stock,4.6
+WD Blue 1TB,MC-SSD-WD-002,SATA SSD for everyday computing,Western Digital,89.99,Storage,"SATA,reliable,mainstream,upgrade",In Stock,4.4
+Crucial Ballistix 16GB,MC-RAM-CRU-001,DDR4-3200 gaming memory,Crucial,79.99,Memory,"DDR4,gaming,overclocking,reliable",In Stock,4.5
+Gigabyte X570 AORUS Elite,MC-MB-GIG-002,ATX motherboard with PCIe 4.0,Gigabyte,199.99,Motherboards,"X570,PCIe 4.0,WiFi,premium",In Stock,4.4
+Seasonic Focus Plus Gold 650W,MC-PSU-SEA-002,650W 80+ Gold modular PSU,Seasonic,109.99,Power Supplies,"650W,80+ Gold,modular,premium",In Stock,4.6
+Scythe Fuma 2,MC-COOL-SCY-001,Dual tower air cooler,Scythe,59.99,Cooling,"air cooling,dual tower,quiet,value",In Stock,4.7
+Phanteks Eclipse P300A,MC-CASE-PHA-001,Mid-tower case with mesh front,Phanteks,69.99,Cases,"mid-tower,mesh,airflow,modern",In Stock,4.5
+MSI Optix MAG274QRF-QD,MC-MON-MSI-001,27-inch 1440p 165Hz quantum dot monitor,MSI,399.99,Monitors,"1440p,165Hz,quantum dot,gaming",In Stock,4.7
+Razer Basilisk V3,MC-MOUSE-RAZ-002,Gaming mouse with 11 programmable buttons,Razer,69.99,Peripherals,"gaming,programmable,RGB,ergonomic",In Stock,4.6
+Ducky One 2 Mini,MC-KB-DUCK-001,60% mechanical keyboard with Cherry MX,Ducky,109.99,Peripherals,"60%,mechanical,Cherry MX,compact",In Stock,4.8
+Sennheiser HD 599,MC-AUDIO-SEN-001,Open-back audiophile headphones,Sennheiser,199.99,Audio,"open-back,audiophile,comfortable,premium",In Stock,4.7
+AMD Ryzen 9 5950X,MC-CPU-AMD-004,16-core processor for workstations,AMD,799.99,Processors,"workstation,16-core,AM4,professional",In Stock,4.8
+ASUS ROG Strix RTX 3080,MC-GPU-ASUS-002,High-end gaming graphics card,ASUS,699.99,Graphics Cards,"4K gaming,ray tracing,RGB,premium",In Stock,4.7
+Samsung 980 1TB,MC-SSD-SAM-003,PCIe 3.0 NVMe SSD,Samsung,99.99,Storage,"NVMe,PCIe 3.0,reliable,mainstream",In Stock,4.5
+G.Skill Trident Z Neo 32GB,MC-RAM-GSK-003,DDR4-3600 optimized for AMD,G.Skill,179.99,Memory,"DDR4,AMD optimized,RGB,high speed",In Stock,4.6
+ASUS ROG Strix X570-E Gaming,MC-MB-ASUS-004,Premium gaming motherboard,ASUS,329.99,Motherboards,"X570,WiFi 6,RGB,premium gaming",In Stock,4.7
+Corsair RM850x,MC-PSU-COR-002,850W 80+ Gold modular PSU,Corsair,149.99,Power Supplies,"850W,80+ Gold,modular,quiet",In Stock,4.8
+NZXT Kraken X63,MC-COOL-NZXT-001,280mm AIO with LCD display,NZXT,149.99,Cooling,"AIO,280mm,LCD display,RGB",In Stock,4.6
+Lian Li Lancool II Mesh,MC-CASE-LIA-002,Mid-tower case with excellent airflow,Lian Li,99.99,Cases,"mid-tower,mesh,airflow,premium",In Stock,4.7
+Samsung Odyssey G7 32",MC-MON-SAM-001,32-inch 1440p 240Hz curved monitor,Samsung,699.99,Monitors,"1440p,240Hz,curved,HDR",In Stock,4.6
+Logitech G Pro Wireless,MC-MOUSE-LOG-004,Wireless esports gaming mouse,Logitech,129.99,Peripherals,"wireless,esports,lightweight,professional",In Stock,4.7
+Corsair K70 RGB MK.2,MC-KB-COR-002,Full-size mechanical gaming keyboard,Corsair,169.99,Peripherals,"full-size,mechanical,RGB,premium",In Stock,4.5
+Focal Utopia,MC-AUDIO-FOC-001,High-end open-back headphones,Focal,3999.99,Audio,"high-end,open-back,audiophile,luxury",In Stock,4.9
+Intel Core i5-12400F,MC-CPU-I5-002,6-core processor without integrated graphics,Intel,179.99,Processors,"gaming,mainstream,LGA1700,value",In Stock,4.6
+MSI GeForce RTX 4060,MC-GPU-MSI-003,Entry-level RTX graphics card,MSI,299.99,Graphics Cards,"1080p,ray tracing,DLSS 3,efficient",In Stock,4.5
+Crucial P3 1TB,MC-SSD-CRU-002,Budget NVMe SSD,Crucial,59.99,Storage,"NVMe,budget,reliable,basic",In Stock,4.3
+Kingston Fury Beast 16GB,MC-RAM-KIN-001,DDR4-3200 gaming memory,Kingston,69.99,Memory,"DDR4,gaming,reliable,value",In Stock,4.4
+MSI B550M Pro-B,MC-MB-MSI-003,Micro-ATX motherboard with PCIe 4.0,MSI,79.99,Motherboards,"micro-ATX,B550,PCIe 4.0,value",In Stock,4.3
+EVGA 600 BR,MC-PSU-EVG-003,600W 80+ Bronze power supply,EVGA,49.99,Power Supplies,"600W,80+ Bronze,budget,reliable",In Stock,4.2
+ID-Cooling SE-224-XT,MC-COOL-IDC-001,Budget tower air cooler,ID-Cooling,29.99,Cooling,"air cooling,budget,tower,efficient",In Stock,4.3
+Silverstone SG13,MC-CASE-SIL-001,Mini-ITX case for compact builds,Silverstone,59.99,Cases,"mini-ITX,compact,SFF,portable",In Stock,4.4
+ASUS VA24EHE,MC-MON-ASUS-005,24-inch 1080p IPS monitor,ASUS,109.99,Monitors,"1080p,IPS,eye care,office",In Stock,4.3
+Corsair Harpoon RGB,MC-MOUSE-COR-001,Budget gaming mouse with RGB,Corsair,29.99,Peripherals,"budget,gaming,RGB,lightweight",In Stock,4.2
+Corsair K55 RGB,MC-KB-COR-003,Membrane gaming keyboard with RGB,Corsair,49.99,Peripherals,"membrane,gaming,RGB,budget",In Stock,4.1
+Philips SHP9500,MC-AUDIO-PHI-001,Open-back headphones for gaming,Philips,79.99,Audio,"open-back,gaming,comfortable,value",In Stock,4.5
+AMD Ryzen 3 3300X,MC-CPU-AMD-005,4-core processor for budget builds,AMD,129.99,Processors,"budget,gaming,AM4,efficient",In Stock,4.4
+Zotac GeForce GTX 1650,MC-GPU-ZOT-001,Entry-level graphics card,Zotac,149.99,Graphics Cards,"entry-level,1080p,budget,compact",In Stock,4.2
+ADATA SU635 480GB,MC-SSD-ADA-001,Budget SATA SSD,ADATA,49.99,Storage,"SATA,budget,reliable,upgrade",In Stock,4.1
+Patriot Viper Steel 8GB,MC-RAM-PAT-001,DDR4-3200 single stick,Patriot,34.99,Memory,"DDR4,single stick,budget,reliable",In Stock,4.0
+ASRock A320M-HDV,MC-MB-ASR-002,Basic micro-ATX motherboard,ASRock,49.99,Motherboards,"micro-ATX,A320,basic,budget",In Stock,3.9
+ARESGAME AGV 500W,MC-PSU-ARE-001,500W 80+ power supply,ARESGAME,39.99,Power Supplies,"500W,80+,budget,basic",In Stock,3.8
+Intel Stock Cooler,MC-COOL-INT-001,Basic stock cooler for Intel CPUs,Intel,24.99,Cooling,"stock cooler,basic,Intel,budget",In Stock,3.9
+DIYPC MA01,MC-CASE-DIY-001,Micro-ATX budget case,DIYPC,29.99,Cases,"micro-ATX,budget,basic,compact",In Stock,3.7
+Acer SB220Q,MC-MON-ACER-001,21.5-inch 1080p IPS monitor,Acer,79.99,Monitors,"1080p,IPS,budget,compact",In Stock,4.1
+VicTsing MM057,MC-MOUSE-VIC-001,Wireless mouse with silent clicks,VicTsing,19.99,Peripherals,"wireless,silent,budget,office",In Stock,3.8
+AmazonBasics Mechanical Keyboard,MC-KB-AMZ-002,Budget mechanical keyboard,AmazonBasics,59.99,Peripherals,"mechanical,budget,basic,reliable",In Stock,3.9
+Koss KPH30i,MC-AUDIO-KOSS-001,On-ear headphones with inline mic,Koss,29.99,Audio,"on-ear,budget,portable,mic",In Stock,4.2
+Intel Core i9-12900K,MC-CPU-I9-002,16-core flagship processor,Intel,589.99,Processors,"flagship,gaming,workstation,LGA1700",In Stock,4.7
+ASUS TUF Gaming RTX 4070 Ti,MC-GPU-ASUS-006,High-performance graphics card,ASUS,799.99,Graphics Cards,"1440p,4K,ray tracing,premium",In Stock,4.6
+WD Black SN770 2TB,MC-SSD-WD-003,High-performance NVMe SSD,Western Digital,179.99,Storage,"NVMe,high performance,gaming,fast",In Stock,4.5
+Corsair Vengeance RGB RT 32GB,MC-RAM-COR-004,DDR4-3600 RGB memory kit,Corsair,159.99,Memory,"DDR4,RGB,high speed,premium",In Stock,4.6
+ASUS ROG Crosshair VIII Hero,MC-MB-ASUS-007,Premium X570 motherboard,ASUS,379.99,Motherboards,"X570,premium,WiFi 6,overclocking",In Stock,4.7
+Seasonic Prime TX-1000,MC-PSU-SEA-003,1000W 80+ Titanium PSU,Seasonic,299.99,Power Supplies,"1000W,80+ Titanium,premium,efficient",In Stock,4.8
+Arctic Liquid Freezer II 360,MC-COOL-ARC-002,360mm AIO liquid cooler,Arctic,129.99,Cooling,"AIO,360mm,high performance,quiet",In Stock,4.7
+Fractal Design Meshify 2,MC-CASE-FRA-002,Mid-tower case with mesh front panel,Fractal Design,139.99,Cases,"mid-tower,mesh,airflow,premium",In Stock,4.6
+LG 27GN950-B,MC-MON-LG-003,27-inch 4K 144Hz gaming monitor,LG,799.99,Monitors,"4K,144Hz,HDR,premium gaming",In Stock,4.8
+Razer Viper Ultimate,MC-MOUSE-RAZ-003,Wireless gaming mouse with charging dock,Razer,149.99,Peripherals,"wireless,gaming,charging dock,lightweight",In Stock,4.7
+Razer Huntsman Elite,MC-KB-RAZ-001,Optical mechanical gaming keyboard,Razer,199.99,Peripherals,"optical,mechanical,RGB,premium",In Stock,4.6
+Audeze LCD-X,MC-AUDIO-AUD-001,Planar magnetic headphones,Audeze,1199.99,Audio,"planar magnetic,professional,high-end,studio",In Stock,4.8
+AMD Ryzen 7 5800X3D,MC-CPU-AMD-006,8-core processor with 3D V-Cache,AMD,449.99,Processors,"gaming,3D V-Cache,AM4,high performance",In Stock,4.8
+Gigabyte RTX 4080 Gaming OC,MC-GPU-GIG-002,High-end graphics card with triple fans,Gigabyte,1199.99,Graphics Cards,"4K,ray tracing,triple fan,premium",In Stock,4.7
+Samsung 990 PRO 1TB,MC-SSD-SAM-004,PCIe 4.0 flagship NVMe SSD,Samsung,149.99,Storage,"PCIe 4.0,flagship,fast,premium",In Stock,4.8
+G.Skill Trident Z5 32GB,MC-RAM-GSK-004,DDR5-6000 high-speed memory,G.Skill,299.99,Memory,"DDR5,high speed,RGB,premium",In Stock,4.7
+ASUS ROG Maximus Z690 Hero,MC-MB-ASUS-008,Premium Z690 motherboard,ASUS,599.99,Motherboards,"Z690,premium,DDR5,overclocking",In Stock,4.8
+Corsair AX1600i,MC-PSU-COR-003,1600W 80+ Titanium digital PSU,Corsair,599.99,Power Supplies,"1600W,80+ Titanium,digital,premium",In Stock,4.9
+NZXT Kraken Z73,MC-COOL-NZXT-002,360mm AIO with 2.36-inch LCD display,NZXT,279.99,Cooling,"AIO,360mm,LCD display,premium",In Stock,4.7
+Lian Li O11D XL-ROG,MC-CASE-LIA-003,Full-tower case with ROG certification,Lian Li,199.99,Cases,"full-tower,ROG,premium,showcase",In Stock,4.8
+ASUS ROG Swift PG32UQX,MC-MON-ASUS-009,32-inch 4K 144Hz mini-LED monitor,ASUS,2999.99,Monitors,"4K,144Hz,mini-LED,HDR1400",In Stock,4.9
+Logitech G Pro X Superlight 2,MC-MOUSE-LOG-005,Next-gen wireless gaming mouse,Logitech,159.99,Peripherals,"wireless,next-gen,lightweight,esports",In Stock,4.8
+Wooting 60HE,MC-KB-WOO-001,Analog mechanical keyboard,Wooting,179.99,Peripherals,"analog,mechanical,gaming,innovative",In Stock,4.7
+Dan Clark Audio Aeon 2,MC-AUDIO-DAN-001,Closed-back planar magnetic headphones,Dan Clark Audio,899.99,Audio,"planar magnetic,closed-back,premium,portable",In Stock,4.8
+Intel Core i7-13700KF,MC-CPU-I7-002,16-core processor without integrated graphics,Intel,409.99,Processors,"gaming,workstation,no iGPU,high performance",In Stock,4.7
+MSI GeForce RTX 4070 Ti Super,MC-GPU-MSI-004,Enhanced RTX 4070 Ti graphics card,MSI,799.99,Graphics Cards,"1440p,4K,ray tracing,enhanced",In Stock,4.6
+Crucial T700 2TB,MC-SSD-CRU-003,PCIe 5.0 NVMe SSD with heatsink,Crucial,299.99,Storage,"PCIe 5.0,fastest,heatsink,cutting-edge",In Stock,4.7
+Corsair Dominator Titanium 64GB,MC-RAM-COR-005,DDR5-5600 premium memory kit,Corsair,499.99,Memory,"DDR5,premium,64GB,workstation",In Stock,4.8
+MSI MEG Z790 Godlike,MC-MB-MSI-004,Flagship Z790 motherboard,MSI,899.99,Motherboards,"Z790,flagship,premium,overclocking",In Stock,4.8
+be quiet! Dark Power Pro 12 1500W,MC-PSU-BQ-001,1500W 80+ Titanium silent PSU,be quiet!,449.99,Power Supplies,"1500W,80+ Titanium,silent,premium",In Stock,4.9
+Custom Loop Kit Pro,MC-COOL-CUS-001,Complete custom water cooling kit,EK Water Blocks,599.99,Cooling,"custom loop,water cooling,enthusiast,DIY",In Stock,4.6
+Thermaltake Core P8,MC-CASE-TT-002,Open-frame showcase case,Thermaltake,299.99,Cases,"open-frame,showcase,wall-mount,unique",In Stock,4.5
+Samsung Odyssey Neo G9,MC-MON-SAM-002,49-inch ultrawide 240Hz monitor,Samsung,1699.99,Monitors,"ultrawide,240Hz,curved,immersive",In Stock,4.7
+Finalmouse Starlight-12,MC-MOUSE-FIN-001,Ultra-lightweight wireless gaming mouse,Finalmouse,189.99,Peripherals,"ultra-lightweight,wireless,limited,premium",In Stock,4.6
+Keycult No. 1/65,MC-KB-KEY-002,Premium custom mechanical keyboard,Keycult,599.99,Peripherals,"custom,premium,65%,enthusiast",In Stock,4.9
+Meze Empyrean,MC-AUDIO-MEZ-001,Flagship planar magnetic headphones,Meze Audio,2999.99,Audio,"flagship,planar magnetic,luxury,handcrafted",In Stock,4.9
+AMD Ryzen Threadripper PRO 5995WX,MC-CPU-AMD-007,64-core workstation processor,AMD,6499.99,Processors,"64-core,workstation,professional,extreme",In Stock,4.9
+NVIDIA RTX A6000,MC-GPU-NV-002,Professional workstation graphics card,NVIDIA,4999.99,Graphics Cards,"workstation,professional,48GB,content creation",In Stock,4.8
+Intel Optane 905P 1.5TB,MC-SSD-INT-001,3D XPoint storage drive,Intel,1299.99,Storage,"3D XPoint,ultra-fast,professional,enterprise",In Stock,4.7
+G.Skill Trident Z5 RGB 128GB,MC-RAM-GSK-005,DDR5-5600 extreme capacity kit,G.Skill,1999.99,Memory,"DDR5,128GB,extreme,workstation",In Stock,4.8
+ASUS Pro WS WRX80E-SAGE,MC-MB-ASUS-010,Workstation motherboard for Threadripper,ASUS,899.99,Motherboards,"workstation,Threadripper,professional,enterprise",In Stock,4.7
+Seasonic Prime PX-1300,MC-PSU-SEA-004,1300W 80+ Platinum modular PSU,Seasonic,299.99,Power Supplies,"1300W,80+ Platinum,modular,high-end",In Stock,4.8
+Aqua Computer Aquaero 6 XT,MC-COOL-AQU-001,Advanced fan and pump controller,Aqua Computer,199.99,Cooling,"fan controller,advanced,monitoring,enthusiast",In Stock,4.6
+Caselabs Mercury S8,MC-CASE-CASE-001,Premium aluminum case,CaseLabs,1299.99,Cases,"aluminum,premium,custom,enthusiast",In Stock,4.8
+EIZO ColorEdge CG319X,MC-MON-EIZ-001,31.1-inch 4K professional monitor,EIZO,5999.99,Monitors,"4K,professional,color accurate,reference",In Stock,4.9
+Logitech MX Master 3S,MC-MOUSE-LOG-006,Premium productivity mouse,Logitech,99.99,Peripherals,"productivity,wireless,premium,ergonomic",In Stock,4.7
+Happy Hacking Keyboard Professional,MC-KB-HAP-001,Premium compact keyboard,PFU,299.99,Peripherals,"compact,premium,Topre,professional",In Stock,4.8
+Stax SR-009S,MC-AUDIO-STAX-001,Electrostatic earspeakers,Stax,4499.99,Audio,"electrostatic,flagship,reference,audiophile",In Stock,4.9
+Intel Xeon W-3375,MC-CPU-INT-001,38-core workstation processor,Intel,4999.99,Processors,"38-core,workstation,Xeon,enterprise",In Stock,4.7
+Quadro RTX 8000,MC-GPU-NV-003,48GB professional graphics card,NVIDIA,5999.99,Graphics Cards,"48GB,professional,workstation,AI",In Stock,4.8
+Samsung PM9A3 7.68TB,MC-SSD-SAM-005,Enterprise NVMe SSD,Samsung,2999.99,Storage,"enterprise,7.68TB,NVMe,data center",In Stock,4.7
+Micron DDR5-4800 256GB,MC-RAM-MIC-001,ECC registered server memory,Micron,3999.99,Memory,"DDR5,ECC,256GB,server",In Stock,4.6
+Supermicro X12SPi-TF,MC-MB-SUP-001,Server motherboard with dual 10GbE,Supermicro,599.99,Motherboards,"server,dual 10GbE,enterprise,workstation",In Stock,4.5
+Delta DPS-2000BB,MC-PSU-DEL-001,2000W server power supply,Delta,399.99,Power Supplies,"2000W,server,enterprise,redundant",In Stock,4.4
+Noctua NH-U14S TR4-SP3,MC-COOL-NOC-002,Air cooler for Threadripper,Noctua,89.99,Cooling,"air cooling,Threadripper,premium,quiet",In Stock,4.8
+Silverstone TJ07,MC-CASE-SIL-002,Aluminum full-tower case,Silverstone,399.99,Cases,"aluminum,full-tower,premium,classic",In Stock,4.6
+Dell UltraSharp UP3221Q,MC-MON-DELL-002,32-inch 4K professional monitor,Dell,2999.99,Monitors,"4K,professional,color accurate,Dell",In Stock,4.7
+3Dconnexion SpaceMouse Pro,MC-MOUSE-3DC-001,3D navigation device,3Dconnexion,499.99,Peripherals,"3D navigation,professional,CAD,design",In Stock,4.6
+Optimus Maximus,MC-KB-OPT-001,OLED key display keyboard,Optimus,1599.99,Peripherals,"OLED keys,innovative,premium,unique",In Stock,4.3
+Sennheiser HE 1,MC-AUDIO-SEN-002,Flagship electrostatic headphones,Sennheiser,59999.99,Audio,"electrostatic,flagship,luxury,ultimate",In Stock,5.0
+Apple Mac Studio M2 Ultra,MC-COMP-APP-001,Compact workstation with M2 Ultra chip,Apple,3999.99,Computers,"M2 Ultra,compact,workstation,macOS",In Stock,4.8
+Microsoft Surface Studio 2+,MC-COMP-MIC-001,All-in-one creative workstation,Microsoft,4299.99,Computers,"all-in-one,creative,touchscreen,Windows",In Stock,4.6
+HP Z8 Fury G5,MC-COMP-HP-001,Dual-socket workstation,HP,8999.99,Computers,"dual-socket,workstation,professional,enterprise",In Stock,4.7
+Dell Precision 7000 Series,MC-COMP-DELL-001,Mobile workstation laptop,Dell,5999.99,Computers,"mobile workstation,professional,laptop,powerful",In Stock,4.5
+Lenovo ThinkPad P1 Gen 5,MC-COMP-LEN-001,Thin mobile workstation,Lenovo,3999.99,Computers,"thin,mobile workstation,ThinkPad,professional",In Stock,4.6
+ASUS ProArt StudioBook Pro 16,MC-COMP-ASUS-011,Creative professional laptop,ASUS,2999.99,Computers,"creative,professional,laptop,color accurate",In Stock,4.4
+MSI Creator Z17,MC-COMP-MSI-001,Content creator laptop,MSI,2499.99,Computers,"content creation,laptop,gaming,creative",In Stock,4.3
+Razer Blade 18,MC-COMP-RAZ-001,Gaming laptop with RTX 4090,Razer,4999.99,Computers,"gaming laptop,RTX 4090,premium,portable",In Stock,4.5
+Alienware Aurora R15,MC-COMP-ALIEN-001,Gaming desktop with liquid cooling,Alienware,3499.99,Computers,"gaming desktop,liquid cooling,RGB,premium",In Stock,4.4
+Origin PC Chronos,MC-COMP-ORI-001,Custom gaming desktop,Origin PC,4999.99,Computers,"custom,gaming desktop,high-end,boutique",In Stock,4.6
+Corsair One i300,MC-COMP-COR-001,Compact gaming desktop,Corsair,4499.99,Computers,"compact,gaming desktop,liquid cooled,premium",In Stock,4.5
+NZXT BLD H7,MC-COMP-NZXT-001,Pre-built gaming PC,NZXT,2999.99,Computers,"pre-built,gaming PC,RGB,mainstream",In Stock,4.3
+iBuyPower Gaming PC,MC-COMP-IBP-001,Custom gaming desktop,iBuyPower,1999.99,Computers,"custom,gaming desktop,value,RGB",In Stock,4.2
+CyberPowerPC Luxe,MC-COMP-CYB-001,High-end gaming desktop,CyberPowerPC,3999.99,Computers,"high-end,gaming desktop,custom,performance",In Stock,4.3
+Maingear Vybe,MC-COMP-MAIN-001,Gaming desktop with tempered glass,Maingear,2499.99,Computers,"gaming desktop,tempered glass,custom,boutique",In Stock,4.4
+Digital Storm Lynx,MC-COMP-DIG-001,Compact gaming desktop,Digital Storm,3499.99,Computers,"compact,gaming desktop,premium,custom",In Stock,4.5
+Falcon Northwest Talon,MC-COMP-FAL-001,Hand-built gaming desktop,Falcon Northwest,4999.99,Computers,"hand-built,gaming desktop,premium,artisan",In Stock,4.7
+Puget Systems Genesis II,MC-COMP-PUG-001,Workstation desktop,Puget Systems,7999.99,Computers,"workstation,professional,custom,reliable",In Stock,4.8
+Xi Computer Aegis,MC-COMP-XI-001,Gaming and workstation hybrid,Xi Computer,5999.99,Computers,"hybrid,gaming,workstation,custom",In Stock,4.6
+Velocity Micro Raptor Z95,MC-COMP-VEL-001,Extreme gaming desktop,Velocity Micro,8999.99,Computers,"extreme,gaming desktop,custom,high-end",In Stock,4.7
+
+
